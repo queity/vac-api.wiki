@@ -1,1 +1,1 @@
-Sejam bem vindos a Wiki da api!
+Sejam bem vindos a Wiki da API VAC!
