@@ -5,5 +5,5 @@
 
 <hr class="solid">
 
-- [Contrução do Projeto](https://github.com/queity/vac-api/wiki/Constru%C3%A7%C3%A3o-do-Projeto) - Documentação sobre a construção da api.
+- [Construção do Projeto](https://github.com/queity/vac-api/wiki/Constru%C3%A7%C3%A3o-do-Projeto) - Documentação sobre a construção da api.
 
