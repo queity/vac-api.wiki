@@ -1,0 +1,1 @@
+Documentação sobre a construção do projeto e suas tecnologias.
